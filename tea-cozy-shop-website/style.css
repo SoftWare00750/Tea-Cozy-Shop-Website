@@ -1,0 +1,169 @@
+/* Universal Styles */
+body {
+  font-family: Helvetica, sans-serif;
+  font-size: 22px;
+  color: seashell;
+  background-color: black;
+  opacity: 0.9;
+  margin: 0;
+  text-align: center;
+}
+
+a {
+  color: seashell;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Header Section */
+header {
+  height: 69px;
+  width: 100%;
+  position: fixed;
+  z-index: 10;
+  background-color: black;
+  border-bottom: 1px solid seashell;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header img.logo {
+  height: 50px;
+  margin-left: 10px;
+}
+
+nav {
+  margin-right: 10px;
+}
+
+nav span {
+  padding: 0 10px;
+  text-decoration: underline;
+}
+
+/* Main Content - Fluid Width */
+.main-content {
+  padding-top: 69px;
+  max-width: 1200px; /* Limit maximum size */
+  width: 100%;       /* Allow it to shrink */
+  margin: auto;
+}
+
+/* Mission Section */
+#mission {
+  min-height: 700px;
+  background-image: url("https://content.codecademy.com/courses/freelance-1/unit-4/img-mission-background.jpg");
+  background-position: center;
+  background-size: cover;
+  align-items: center;
+}
+
+.content-box {
+  background-color: black;
+  width: 100%;
+  padding: 10px 0;
+}
+
+/* Tea of the Month Section */
+#featured {
+  margin: auto;
+  max-width: 1000px;
+  width: 100%;
+  padding-top: 70px;
+}
+
+.tea-gallery {
+  padding: 10px;
+  justify-content: center;
+}
+
+.item {
+  padding: 10px;
+}
+
+.item img {
+  height: 200px;
+  width: 300px;
+  display: block;
+  margin-bottom: 10px;
+  max-width: 100%; /* Ensures images don't overflow on tiny screens */
+  height: auto;
+}
+
+/* Locations Section */
+#locations {
+  background-image: url("https://content.codecademy.com/courses/freelance-1/unit-4/img-locations-background.jpg");
+  min-height: 500px;
+  background-size: cover;
+  background-position: center;
+  padding-top: 70px;
+  padding-bottom: 50px;
+}
+
+.locations-container h2 {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.card {
+  background-color: black;
+  width: 300px;
+  margin: 10px 20px;
+  opacity: 1.0;
+  padding: 10px;
+}
+
+/* Footer Section */
+footer {
+  padding: 50px 0;
+}
+
+.copyright {
+  text-align: left;
+  margin-left: 20px;
+}
+
+/* --- MEDIA QUERIES --- */
+
+/* Tablet Adjustment (Max 1024px) */
+@media only screen and (max-width: 1024px) {
+  .main-content {
+    width: 95%;
+  }
+}
+
+/* Mobile Adjustment (Max 600px) */
+@media only screen and (max-width: 600px) {
+  header {
+    height: auto;
+    flex-direction: column;
+    padding: 10px 0;
+  }
+  
+  nav {
+    margin-top: 10px;
+    font-size: 18px;
+  }
+
+  .main-content {
+    padding-top: 120px; /* Extra space for the taller stacked header */
+  }
+
+  #mission {
+    min-height: 400px;
+  }
+
+  .card {
+    width: 80%; /* Cards take up more width on phones */
+    margin: 10px auto;
+  }
+  
+  body {
+    font-size: 18px; /* Slightly smaller text for readability */
+  }
+}
